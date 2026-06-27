@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BILAL H4X | Premium Registry Suite</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            /* Synchronized theme color from panel.html */
+            --primary: #00ffcc; 
+            --primary-glow: rgba(0, 255, 204, 0.4);
+            --bg-dark: #060608;
+            --panel-bg: #0b0c10;
+            --card-bg: #111319;
+            --border: rgba(255, 255, 255, 0.05);
+            --text-muted: #6c7281;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', system-ui, sans-serif; }
+        body { background-color: var(--bg-dark); color: #ffffff; overflow-x: hidden; }
+
+        /* Tactical Header */
+        header {
+            display: flex; justify-content: space-between; align-items: center; padding: 18px 8%;
+            border-bottom: 1px solid var(--border); background: rgba(6, 6, 8, 0.9); backdrop-filter: blur(12px);
+            position: sticky; top: 0; z-index: 100;
+        }
+        .logo { font-size: 20px; font-weight: 900; letter-spacing: 2px; text-transform: uppercase; color: #fff; text-decoration: none; display: flex; align-items: center; gap: 8px; }
+        .logo span { color: var(--primary); text-shadow: 0 0 10px var(--primary-glow); }
+        
+        nav a { color: #888; text-decoration: none; margin-left: 30px; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; transition: 0.2s; }
+        nav a:hover, nav a.active { color: #fff; text-shadow: 0 0 10px rgba(255,255,255,0.3); }
+
+        /* Hero Wrapper */
+        .hero { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 100px 20px 60px 20px; }
+        
+        .status-pill { background: rgba(0, 255, 204, 0.05); border: 1px solid rgba(0, 255, 204, 0.2); color: var(--primary); padding: 6px 16px; border-radius: 50px; font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 25px; display: inline-flex; align-items: center; gap: 8px; }
+        .status-pill i { font-size: 8px; box-shadow: 0 0 8px var(--primary-glow); border-radius: 50%; }
+
+        /* Stylish Header Customization */
+        .hero h1 { font-size: 56px; font-weight: 900; letter-spacing: -1px; text-transform: uppercase; line-height: 1.1; margin-bottom: 20px; }
+        .hero h1 span { display: block; color: var(--primary); font-style: italic; background: linear-gradient(135deg, #fff 30%, var(--primary)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .hero p { color: var(--text-muted); font-size: 16px; max-width: 600px; margin-bottom: 40px; line-height: 1.6; }
+
+        /* Action Controls */
+        .btn-group { display: flex; gap: 15px; }
+        .btn { padding: 15px 32px; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; border-radius: 6px; cursor: pointer; text-decoration: none; transition: all 0.2s ease; display: inline-flex; align-items: center; gap: 10px; }
+        .btn-main { background: #fff; color: #000; font-weight: 800; }
+        .btn-main:hover { background: #e0e0e5; transform: translateY(-2px); }
+        .btn-outline { background: transparent; color: #fff; border: 1px solid var(--border); }
+        .btn-outline:hover { background: rgba(255,255,255,0.03); border-color: rgba(255,255,255,0.2); transform: translateY(-2px); }
+
+        /* Tech Highlights Grid */
+        .spec-grid { max-width: 1100px; margin: 40px auto 100px auto; padding: 0 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+        .spec-card { background: var(--panel-bg); border: 1px solid var(--border); border-radius: 8px; padding: 30px; transition: 0.3s; }
+        .spec-card:hover { border-color: rgba(0, 255, 204, 0.3); background: rgba(17, 19, 25, 0.3); }
+        .spec-card i { color: var(--primary); font-size: 24px; margin-bottom: 20px; }
+        .spec-card h3 { font-size: 18px; font-weight: 700; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 0.5px; }
+        .spec-card p { color: var(--text-muted); font-size: 13px; line-height: 1.6; }
+
+        footer { text-align: center; padding: 40px 20px; border-top: 1px solid var(--border); color: #444; font-size: 13px; font-weight: 600; background: #040405; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo"><i class="fa-solid fa-crosshairs"></i> BILAL <span>H4X</span></a>
+        <nav>
+            <a href="index.html" class="active">Home</a>
+            <a href="panel.html">Free Panel</a>
+            <a href="https://discord.gg/" target="_blank">Discord</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="status-pill"><i class="fa-solid fa-circle"></i> ALL SYSTEMS OPERATIONAL</div>
+        <!-- Customized Brand Name layout with style matching the color request -->
+        <h1>BILAL <span>H4X SYSTEM</span></h1>
+        <p>Advanced private system configurations engineering pure zero-delay performance. Eliminate device processing overhead natively and securely.</p>
+        
+        <div class="btn-group">
+            <a href="panel.html" class="btn btn-main">Access Live Panel <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="https://discord.gg/" target="_blank" class="btn btn-outline"><i class="fa-brands fa-discord"></i> Join Community</a>
+        </div>
+    </section>
+
+    <section class="spec-grid">
+        <div class="spec-card">
+            <i class="fa-solid fa-bolt-lightning"></i>
+            <h3>Kernel Optimization</h3>
+            <p>Direct adjustments applied to structural environment paths to eliminate input device conversion delays.</p>
+        </div>
+        <div class="spec-card">
+            <i class="fa-solid fa-network-wired"></i>
+            <h3>Network Serialization</h3>
+            <p>Fine-tunes dynamic buffer distribution vectors and flushes data layer holds to maximize connection consistency.</p>
+        </div>
+        <div class="spec-card">
+            <i class="fa-solid fa-shield-halved"></i>
+            <h3>Zero Injections</h3>
+            <p>100% clean operations deploying entirely safe environment configurations without tampering with core application frameworks.</p>
+        </div>
+    </section>
+
+    <footer>&copy; 2026 BILAL H4X. All rights reserved.</footer>
+
+</body>
+</html>
